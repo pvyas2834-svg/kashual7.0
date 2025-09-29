@@ -1,0 +1,25 @@
+*{
+    
+    color: white;
+}
+
+#navbar {
+    height: 70px;
+    background-color: #0f1111;
+}
+
+button{
+    background-color: yellow;
+    color: black;
+}
+
+#logo{
+    color: orange;
+    font-size: 25px;
+}
+
+a{
+    margin:50px;
+}
+
+
